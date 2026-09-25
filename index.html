@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expense Tracker Privacy Policy</title>
+<style>
+:root{--bg:#fff;--fg:#1c1b1f;--muted:#5f5d66;--link:#1a5fb4;--code:#f1f0f4}
+@media (prefers-color-scheme:dark){:root{--bg:#141317;--fg:#e6e1e5;--muted:#aaa6b0;--link:#8ab4f8;--code:#2a2930}}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,system-ui,"Segoe UI",Roboto,sans-serif;margin:0;padding:32px 16px}
+main{max-width:680px;margin:0 auto}
+h1{font-size:1.7em;line-height:1.25;margin:0 0 .3em} h2{font-size:1.2em;margin:1.8em 0 .4em}
+a{color:var(--link)} code{background:var(--code);padding:1px 5px;border-radius:4px;font-size:.92em}
+em{color:var(--muted);font-style:normal} ul{padding-left:1.3em} li{margin:.35em 0}
+</style></head><body><main>
+<h1>Expense Tracker — Privacy Policy</h1>
+<p><em>Effective 25 September 2026</em></p>
+<p>Expense Tracker records your spending by reading the notifications your bank and wallet apps post on your phone. This policy explains what it reads, what it keeps, and where that data goes.</p>
+<p><strong>The short version:</strong> your transaction data stays on your phone. The app has no account, no server, no analytics and no advertising. It makes one kind of network request — for public exchange rates — and that request contains no information about you or your spending.</p>
+<h2>What the app reads</h2>
+<p>With your permission (<strong>Notification access</strong>, granted in Android Settings), the app reads the title and text of notifications as they arrive on your phone.</p>
+<ul><li>Android gives notification access to <strong>all</strong> notifications, not only those from banks. The app looks at each one to decide whether it describes a transaction.</li><li>A notification that contains an amount of money is stored on your phone, so a transaction is never lost. If it is from a bank or wallet the app understands, it becomes a transaction record. If not, it is kept in a review list you can see in the app.</li><li>A notification with no amount is not stored. The app keeps a short list of recent notifications in memory for troubleshooting; it is cleared whenever the app is closed by the system.</li></ul>
+<p>You can withdraw notification access at any time in Android Settings. The app then stops reading notifications.</p>
+<h2>What the app stores</h2>
+<p>On your phone only, in the app's private storage:</p>
+<ul><li>Transactions: amount, currency, merchant or payee, time, category, and the notification text they were read from.</li><li>Categories you have assigned to merchants, so the app can apply them again.</li><li>Notifications that contained an amount but were not recognised, for you to review.</li><li>Your settings, and a cached copy of exchange rates.</li></ul>
+<h2>What leaves your phone</h2>
+<p><strong>Exchange rates.</strong> About once a day the app requests public reference exchange rates from <a href="https://frankfurter.dev">Frankfurter</a> (<code>api.frankfurter.dev</code>), so spending in different currencies can be shown as one total. The request contains only a base currency and a fixed list of currency codes — the same list for every user, whatever you have spent. It contains no amounts, merchants, account details, or device or user identifiers. Like any web request it reveals your IP address to that service. Frankfurter's own terms govern that service.</p>
+<p><strong>Nothing else is sent automatically.</strong> The app has no account system, analytics, crash reporting, or advertising, and it does not sell or share your data with anyone.</p>
+<p><strong>Things you choose to do:</strong></p>
+<ul><li><strong>Export.</strong> If you export a backup, the app writes your transaction history as a file to the location you pick (for example your phone's storage or a cloud drive app). Where it goes after that is up to you and that service.</li><li><strong>Share.</strong> If you use a share button in the app, the text goes to the app you choose.</li></ul>
+<h2>Backups</h2>
+<p>The app's data is <strong>excluded from Google cloud backup</strong>. When you set up a new phone using a direct device-to-device transfer, Android may copy the app's data straight from the old phone to the new one; that transfer does not go through the developer.</p>
+<h2>Deleting your data</h2>
+<p>All data lives on your phone. To delete it, uninstall the app, or go to Settings &gt; Apps &gt; Expense Tracker &gt; Storage &gt; Clear data. The developer holds no copy, so there is nothing to request deletion of.</p>
+<h2>Children</h2>
+<p>The app is not directed at children under 13.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted at this address with a new effective date. If the app ever sends more than is described above, this policy will say so before that version is released.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:nomiss.dev@gmail.com">nomiss.dev@gmail.com</a></p>
+</main></body></html>
