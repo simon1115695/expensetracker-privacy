@@ -12,9 +12,9 @@ a{color:var(--link)} code{background:var(--code);padding:1px 5px;border-radius:4
 em{color:var(--muted);font-style:normal} ul{padding-left:1.3em} li{margin:.35em 0}
 </style></head><body><main>
 <h1>Tracky (iPhone) — Privacy Policy</h1>
-<p><em>Effective 16 December 2026</em></p>
+<p><em>Effective 23 December 2026</em></p>
 <p>Tracky records your spending from the bank alerts, messages, emails and Apple Wallet payments on your iPhone. This policy explains what it reads, what it keeps, and where that data goes.</p>
-<p><strong>The short version:</strong> your transaction data stays on your iPhone. The app needs no account and has no analytics or advertising. Your spending is never sent to a server, except the trips you choose to share. On its own it makes two kinds of network request, for public exchange rates and for a shared list of shop names, and neither contains information about you or your spending. An alert's wording is sent only when you tap <strong>Fix name</strong> on it.</p>
+<p><strong>The short version:</strong> your transaction data stays on your iPhone. The app needs no account except for trips, and has no analytics or advertising. Your spending is never sent to a server, except the trips you use. On its own it makes two kinds of network request, for public exchange rates and for a shared list of shop names, and neither contains information about you or your spending. An alert's wording is sent only when you tap <strong>Fix name</strong> on it.</p>
 
 <h2>What the app reads</h2>
 <p>Tracky receives data only through Shortcuts automations that <strong>you</strong> set up in Apple's Shortcuts app. Depending on which ones you turn on, an automation passes the app:</p>
@@ -45,7 +45,8 @@ em{color:var(--muted);font-style:normal} ul{padding-left:1.3em} li{margin:.35em 
 <ul>
 <li><strong>Help improve.</strong> On an alert the app could not read, you can choose to send its wording to the developer. The app shows you exactly what will be sent, with every digit replaced by 9, and opens an email in your own mail app. Nothing is sent unless you send that email.</li>
 <li><strong>Fix name.</strong> On a payment the app could not name, you can tap <strong>Fix name</strong>. The app then sends that one alert's wording to the developer's server (<code>tracky-fix.nomiss-dev.workers.dev</code>), after removing balance lines, amounts, card and account numbers and your own name on your iPhone. It also sends the bank's name, the app version and your language setting. No account, device or user identifier is sent. When enough people report the same shop, its name is added to the shared shop-name list above. Nothing is sent unless you tap the button.</li>
-<li><strong>Share a trip.</strong> Sharing is off until you share a trip or join one. You then sign in with Apple; the app asks Apple for your name only, not your email. For each shared trip, Google Firebase (a Google service the developer uses for trips) stores: the trip's name and currency, the names people go by in the trip, and each trip expense (what it was, amount, currency and rate, date, who paid, how it is split, and any note). Everyone in that trip can see it. Your other spending is never sent.</li>
+<li><strong>Trips.</strong> Trips are off until you sign in on the Trips tab, with Apple or Google. Apple is asked for your name only. Google gives your name, email address and profile picture link, and Google Firebase (a Google service the developer uses for trips) keeps them with your sign-in. For each trip, Firebase stores: the trip's name, currency, dates and budget; the names and avatars people go by in it; each expense (what it was, its category, amount, currency and rate, date, who paid, how it is split, and any note); and any photo you add, without its location. Everyone on that trip can see these. Nicknames you give friends stay on your iPhone. Your other spending is never sent.</li>
+<li><strong>How to pay me.</strong> If you fill it in, your PayNow number, DuitNow ID or QR picture, and bank account are stored in Firebase too. Only people on your trips can see them, and only you can change them. Clearing the page deletes them. No money moves in the app.</li>
 <li><strong>Export and share.</strong> If you export or share captures, the text goes to the app or place you choose. Where it goes after that is up to you and that service.</li>
 </ul>
 
@@ -54,7 +55,7 @@ em{color:var(--muted);font-style:normal} ul{padding-left:1.3em} li{margin:.35em 
 
 <h2 id="delete">Deleting your data</h2>
 <p>Your spending lives on your iPhone. To delete it, delete the app. You can also delete captures from within the app.</p>
-<p>Shared trips: <strong>Stop sharing</strong> removes a trip you shared from Firebase; everyone keeps their own copy on their phone. <strong>Leave trip</strong> takes you out of a trip someone else shared; expenses you added stay in that trip for the others. <strong>Delete sharing account</strong> (Settings) leaves every shared trip and deletes your sign-in. To ask about anything still held, email the address below.</p>
+<p>Trips: deleting a trip you made removes it from Firebase for everyone. Leaving a trip removes your payment details from it; expenses you added stay for the others. <strong>Delete sharing account</strong> (Settings) also deletes your payment details, the photos you added and your sign-in. To ask about anything still held, email the address below.</p>
 
 <h2>Children</h2>
 <p>The app is not directed at children under 13.</p>
